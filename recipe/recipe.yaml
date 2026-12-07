@@ -30,7 +30,7 @@ requirements:
     - ${{ compiler('cxx') }}
     - ${{ stdlib("c") }}
     - cmake
-    - pkg-config
+    - pkgconf
     - ninja
   host:
     - libboost-devel
@@ -45,7 +45,7 @@ requirements:
 tests:
   - requirements:
       run:
-        - pkg-config
+        - pkgconf
     script:
       - if: unix
         then:

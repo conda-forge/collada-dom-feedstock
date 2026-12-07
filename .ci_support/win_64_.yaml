@@ -5,14 +5,18 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- vs2022
+- vs
+cxx_compiler_version:
+- '2022'
 libboost_devel:
 - '1.90'
 libxml2_devel:
-- '2.14'
+- '2.15'
 pcre:
 - '8'
 target_platform:
 - win-64
+uriparser:
+- '1'
 zlib:
 - '1'
